@@ -33,6 +33,19 @@ export default function Home() {
               We will route it to the right person and follow up on your
               preferred channel.
             </p>
+            <a
+              href="/api/contact-card"
+              aria-label="Add Cindral to your phone contacts"
+              className="mt-7 inline-flex h-12 w-full items-center justify-center gap-2 rounded-md bg-white px-5 text-base font-semibold text-slate-950 shadow-lg shadow-slate-900/12 transition active:scale-[0.99] sm:hidden"
+            >
+              <span
+                aria-hidden="true"
+                className="grid h-6 w-6 place-items-center rounded-full bg-slate-950 text-lg leading-none text-white"
+              >
+                +
+              </span>
+              Add to Contacts
+            </a>
           </div>
 
           <LeadForm />
